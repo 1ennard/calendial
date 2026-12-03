@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calendial</string>
+    <string name="slot_label_0">Next calendar event</string>
+    <string name="slot_label_1">Calendar event 2</string>
+    <string name="slot_label_2">Calendar event 3</string>
+    <string name="slot_label_3">Calendar event 4</string>
+    <string name="slot_label_4">Calendar event 5</string>
+    <string name="slot_label_5">Calendar event 6</string>
+    <string name="slot_label_date">Date</string>
+
+    <string name="no_title">(No title)</string>
+    <string name="preview_title">Meeting</string>
+
+    <string name="permission_title">Tap to allow</string>
+    <string name="permission_text">calendar</string>
+
+    <string name="settings_title">Calendial</string>
+    <string name="permission_button">Allow calendar access</string>
+    <string name="default_look">Default</string>
+
+    <!-- Main screen: a screen per part of the face, from the outside in -->
+    <string name="setting_dial">Dial</string>
+    <string name="setting_ring">Ring</string>
+    <string name="setting_hands">Hands</string>
+    <string name="setting_text">Text &amp; date</string>
+    <string name="setting_aod">Always-on display</string>
+
+    <!-- Slider pages -->
+    <string name="width">Width</string>
+    <string name="step_default">Regular</string>
+
+    <!-- Dial -->
+    <string name="dial_even_hours">Even hours</string>
+    <string name="dial_odd_hours">Odd hours</string>
+    <string name="mark_numbers">Numbers</string>
+    <string name="mark_dashes">Dashes</string>
+    <string name="mark_dots">Dots</string>
+    <string name="mark_none">None</string>
+    <string name="dial_size">Size</string>
+    <string name="dial_size_title">Dial size</string>
+    <string name="scale_smaller">Smaller</string>
+    <string name="scale_larger">Larger</string>
+    <string name="scale_largest">Largest</string>
+    <string name="summary_scale_smaller">Smaller dial</string>
+    <string name="summary_scale_larger">Larger dial</string>
+    <string name="summary_scale_largest">Largest dial</string>
+    <string name="dial_current_hour">Highlight current hour</string>
+    <string name="dial_upcoming_hour">Highlight upcoming hour</string>
+    <string name="summary_current_hour">Current hour</string>
+    <string name="summary_upcoming_hour">Upcoming hour</string>
+    <string name="dial_upright_numbers">Upright numbers</string>
+
+    <!-- Ring -->
+    <string name="ring_width">Ring width</string>
+    <string name="ring_thinner">Thinner</string>
+    <string name="ring_thicker">Thicker</string>
+    <string name="summary_thinner_ring">Thinner ring</string>
+    <string name="summary_thicker_ring">Thicker ring</string>
+    <string name="setting_hide_long_events">Hide long events</string>
+    <string name="setting_hide_long_events_summary">24 hours or more</string>
+    <string name="summary_long_events">Long events</string>
+    <string name="setting_alarm">Upcoming alarm</string>
+    <string name="setting_alarm_summary">Dot at the next alarm</string>
+    <string name="summary_alarm">Alarm</string>
+    <string name="setting_daylight">Daylight</string>
+    <string name="summary_daylight">Daylight</string>
+    <string name="daylight_on_ring">Daylight on the ring</string>
+    <string name="daylight_times">Sunrise %1$s, sunset %2$s</string>
+    <string name="daylight_polar_night">No sunrise today</string>
+    <string name="daylight_midnight_sun">No sunset today</string>
+    <string name="daylight_needs_place">Needs your location</string>
+    <string name="daylight_location">Update location</string>
+    <string name="daylight_locating">Locating…</string>
+    <string name="daylight_allow_location">Allow location access</string>
+    <string name="daylight_tap_to_locate">Tap to locate</string>
+    <string name="daylight_auto_location">Automatically update location</string>
+    <string name="daylight_hint_auto">Location updates each time these settings open.</string>
+    <string name="daylight_hint">Location does not update automatically.</string>
+
+    <!-- Hands -->
+    <string name="hand_width">Hand width</string>
+    <string name="hand_width_thin">Thin</string>
+    <string name="hand_width_thick">Thick</string>
+    <string name="hour_hand_length">Hour hand length</string>
+    <string name="hour_hand_short">Short</string>
+    <string name="hour_hand_long">Long</string>
+    <string name="summary_thin_hands">Thin hands</string>
+    <string name="summary_thick_hands">Thick hands</string>
+    <string name="summary_short_hour_hand">Short hour hand</string>
+    <string name="summary_long_hour_hand">Long hour hand</string>
+
+    <!-- Text & date -->
+    <string name="setting_system_font">System font</string>
+    <string name="setting_font">Font</string>
+    <string name="font_weight">Weight</string>
+    <string name="weight_regular">Regular</string>
+    <string name="weight_semibold">Semi bold</string>
+    <string name="weight_bold">Bold</string>
+    <string name="font_size">Size</string>
+    <string name="size_regular">Regular</string>
+    <string name="size_large">Large</string>
+    <string name="summary_large_text">Large text</string>
+    <string name="text_date">Date</string>
+    <string name="setting_date_language">Date language</string>
+    <string name="text_event_time">Event time</string>
+    <string name="setting_countdown">Countdown</string>
+    <string name="countdown_off">Off</string>
+    <string name="countdown_15">15 min</string>
+    <string name="countdown_30">30 min</string>
+    <string name="countdown_60">60 min</string>
+    <string name="setting_countdown_start_time">Display event start time</string>
+    <string name="summary_countdown_start_time">with start time</string>
+    <string name="setting_exact_ongoing_time">Exact time of ongoing event</string>
+    <string name="summary_countdown">Countdown %1$s</string>
+    <string name="summary_exact_ongoing_time">Exact time</string>
+
+    <!-- Always-on display, in the order the parts sit on the face -->
+    <string name="aod_hour_hand">Hour hand</string>
+    <string name="aod_minute_hand">Minute hand</string>
+    <string name="aod_current_hour">Current hour</string>
+    <string name="aod_upcoming_hour">Upcoming hour</string>
+    <string name="aod_ring">Ring</string>
+    <string name="aod_date">Date</string>
+    <string name="aod_date_off">Off</string>
+    <string name="aod_date_day">Day only</string>
+    <string name="aod_date_full">Full date</string>
+    <string name="aod_day">Day</string>
+    <string name="aod_time">Event time</string>
+    <string name="aod_title">Event title</string>
+    <string name="aod_complication">Complication</string>
+    <string name="aod_nothing">Nothing</string>
+</resources>

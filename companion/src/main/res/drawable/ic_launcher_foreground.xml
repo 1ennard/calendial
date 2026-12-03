@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon, from assets/icon.svg (drawn on the 108 x 108 adaptive icon canvas inside a circle of
+     radius 41): scaled so that circle becomes the launcher's mask (radius 36). Three events on the
+     ring: the focused one in the accent color, two others in gray. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.878"
+        android:scaleY="0.878">
+        <path
+            android:pathData="M63.235,28.628 A27,27 0 0 1 67.5,77.383"
+            android:strokeWidth="10"
+            android:strokeColor="#D7B8F3"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M54.942,80.984 A27,27 0 0 1 29.334,64.982"
+            android:strokeWidth="10"
+            android:strokeColor="#707070"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M27.066,52.117 A27,27 0 0 1 50.242,27.263"
+            android:strokeWidth="10"
+            android:strokeColor="#BDBDBD"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

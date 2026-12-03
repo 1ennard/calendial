@@ -1,0 +1,11 @@
+.gradle/
+build/
+*/build/
+local.properties
+.DS_Store
+.idea/
+*.iml
+.kotlin/
+__pycache__/
+.claude/
+CLAUDE.md

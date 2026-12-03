@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calendial</string>
+
+    <string name="theme_color_label">Accent color</string>
+    <string name="color_lavender">Lavender</string>
+    <string name="color_yellow">Yellow</string>
+    <string name="color_red">Red</string>
+    <string name="color_pink">Pink</string>
+    <string name="color_green">Green</string>
+    <string name="color_mint">Pastel mint</string>
+    <string name="color_sky">Pastel blue</string>
+    <string name="color_peach">Pastel peach</string>
+
+    <string name="slot_event_1">Next event</string>
+    <string name="slot_event_2">Event 2</string>
+    <string name="slot_event_3">Event 3</string>
+    <string name="slot_event_4">Event 4</string>
+    <string name="slot_event_5">Event 5</string>
+    <string name="slot_event_6">Event 6</string>
+    <string name="slot_date">Date</string>
+    <string name="slot_complication">Complication</string>
+</resources>
